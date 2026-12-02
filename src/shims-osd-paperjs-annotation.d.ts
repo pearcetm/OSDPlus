@@ -24,6 +24,16 @@ declare module 'osd-paperjs-annotation' {
     destroy?(): void;
   }
 
+  export class WebglFeatureOverlay {
+    constructor(viewer: unknown, opts?: Record<string, unknown>);
+    destroy?(): void;
+  }
+
+  export class WebglHeatmapOverlay {
+    constructor(viewer: unknown, opts?: Record<string, unknown>);
+    destroy?(): void;
+  }
+
   export class PaperOverlay {
     constructor(viewer: unknown, opts?: Record<string, unknown>);
     destroy?(): void;
@@ -36,6 +46,9 @@ declare module 'osd-paperjs-annotation' {
 
   export const ANNOTATION_TOOLBAR_PERSIST_ID_PENCIL: string;
   export const ANNOTATION_TOOLBAR_PERSIST_ID_FILE: string;
+  export const ANNOTATION_UI_SCOPE_CLASS: string;
+  export const annotationUIStylesReady: Promise<void> | unknown;
+  export function ensureAnnotationUIStyles(): void | Promise<void> | unknown;
 
   export class ConfigurationWidget {
     constructor(viewer: unknown, widgetOpts?: { storageKey?: string | null });

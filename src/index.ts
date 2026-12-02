@@ -23,10 +23,13 @@ export {
 export {
   ANNOTATION_TOOLBAR_PERSIST_ID_FILE,
   ANNOTATION_TOOLBAR_PERSIST_ID_PENCIL,
+  ANNOTATION_UI_SCOPE_CLASS,
   AnnotationToolkit,
+  annotationUIStylesReady,
   applyRulerPhysicalScaleFromMpp,
   attachAnnotationToolkitConfigurationWidget,
   ConfigurationWidget,
+  ensureAnnotationUIStyles,
   FieldOfViewOverlay,
   MeasurementsOverlay,
   mppFromActiveViewerImage,
@@ -35,4 +38,6 @@ export {
   PaperOverlay,
   RotationControlOverlay,
   ScreenshotOverlay,
+  WebglFeatureOverlay,
+  WebglHeatmapOverlay,
 } from 'osd-paperjs-annotation';

@@ -21,10 +21,12 @@ function readIifeBrowserPreamble(): string {
 const OPA_GLOBAL_EXPORTS = [
   'ANNOTATION_TOOLBAR_PERSIST_ID_FILE',
   'ANNOTATION_TOOLBAR_PERSIST_ID_PENCIL',
+  'ANNOTATION_UI_SCOPE_CLASS',
   'AnnotationLayout',
   'AnnotationToolbar',
   'AnnotationToolkit',
   'AnnotationUITool',
+  'annotationUIStylesReady',
   'applyRulerPhysicalScaleFromMpp',
   'attachAnnotationToolkitConfigurationWidget',
   'mppFromActiveViewerImage',
@@ -33,6 +35,7 @@ const OPA_GLOBAL_EXPORTS = [
   'ConfigurationWidget',
   'DefaultTool',
   'EllipseTool',
+  'ensureAnnotationUIStyles',
   'FeatureCollectionUI',
   'FeatureUI',
   'FieldOfViewOverlay',
@@ -57,6 +60,8 @@ const OPA_GLOBAL_EXPORTS = [
   'TransformTool',
   'ViewerOverlayBase',
   'WandTool',
+  'WebglFeatureOverlay',
+  'WebglHeatmapOverlay',
 ] as const;
 
 /**
