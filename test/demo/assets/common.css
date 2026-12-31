@@ -43,7 +43,7 @@ body.with-topbar > .topbar {
   align-self: stretch;
 }
 
-body.with-topbar > *:not(.topbar) {
+body.with-topbar > .page-content {
   grid-column: 1;
   grid-row: 2;
   min-height: 0;

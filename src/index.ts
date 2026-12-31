@@ -31,6 +31,7 @@ export {
   ConfigurationWidget,
   ensureAnnotationUIStyles,
   FieldOfViewOverlay,
+  getOverlayPointerRouter,
   MeasurementsOverlay,
   mppFromActiveViewerImage,
   mppFromTiledImage,

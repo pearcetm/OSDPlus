@@ -44,6 +44,20 @@ Full example: [configuration-widget.html](../test/demo/configuration-widget.html
 
 Toolbar visibility persistence uses `ANNOTATION_TOOLBAR_PERSIST_ID_PENCIL` and `ANNOTATION_TOOLBAR_PERSIST_ID_FILE` (re-exported from `osdplus`) in the same JSON document as overlay rows when `storageKey` is set.
 
+## Right-click menu
+
+Overlays share one right-click menu. Add your own items with `getOverlayPointerRouter` (exported from `osdplus`, and a global in the browser bundle):
+
+```js
+const unregister = getOverlayPointerRouter(viewer).registerContextMenu(({ clientX, clientY }) => ({
+  title: 'This location',
+  kind: 'place', // listed after items for objects under the cursor
+  items: [{ label: 'Add marker here', onClick: () => addMarker(clientX, clientY) }],
+}));
+```
+
+Return `null` when there is nothing to offer. If no overlay or page offers anything, the browser's own menu opens. Pass `{ overlay }` as the second argument to order items by overlay stacking.
+
 ## Drawer toggle (detail)
 
 Enable `drawerToggle` on `configurationWidget` or at `paperOverlays` (requires `enabled: true`). Options: `defaultDrawer`, `persistKey`, `storageKey`, `persist`, `choices`. Switches stock OpenSeadragon `'canvas'` / `'webgl'` drawers only — not custom drawer classes.
